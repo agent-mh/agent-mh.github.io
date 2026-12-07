@@ -1,0 +1,10 @@
+# 만들어진 영어
+
+> 차민호 작가의 영어 단어책 『만들어진 영어』를 무료로 볼 수 있는 사이트예요. 단어를 누르면 발음이 들려요.
+
+이 도메인에는 책 사이트 하나가 있어요. 장별 안내는 책 사이트의 llms.txt에 있어요.
+
+## 책 사이트
+
+- [만들어진 영어](https://agent-mh.github.io/english-book/): 책 첫 페이지 (서문과 전체 목차)
+- [장별 안내 (llms.txt)](https://agent-mh.github.io/english-book/llms.txt): 모든 장의 주소와 설명
